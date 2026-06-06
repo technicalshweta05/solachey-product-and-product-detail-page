@@ -1,0 +1,718 @@
+/* =========================
+   GLOBAL CSS
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    /* background:#f5f5f5; */
+    background: white;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    width:100%;
+    max-width:1320px;
+    margin:auto;
+    padding:0 20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+    width:100%;
+    background:#f3f3f3;
+    padding:18px 0;
+    position:relative;
+    z-index:9999;
+    box-shadow: 0px 5px 2px 2px #ccc;
+}
+
+.header .container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo img{
+    width:170px;
+    object-fit:contain;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:52px;
+    list-style:none;
+}
+
+.nav-links li a{
+    text-decoration:none;
+    color:#000;
+    font-size:16px;
+    font-weight:600;
+    font-family:'Montserrat', sans-serif;
+    transition:all 0.3s ease;
+}
+
+.nav-links li a:hover{
+    color:#123a7a;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.header-btn a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:255px;
+    height:54px;
+    background:#123a7a;
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:20px;
+    font-weight:700;
+    font-family:'Montserrat', sans-serif;
+    box-shadow:0 8px 25px rgba(18,58,122,0.25);
+    transition:all 0.3s ease;
+}
+
+.header-btn a:hover{
+    transform:scale(1.03);
+    box-shadow:0 10px 30px rgba(18,58,122,0.35);
+}
+
+.header-btn a:active{
+    transform:scale(0.98);
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+
+.hamburger{
+    display:none;
+    font-size:28px;
+    color:#123a7a;
+    cursor:pointer;
+}
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+.mobile-menu{
+    position:absolute;
+    top:90px;
+    left:-100%;
+    width:100%;
+    height:auto;
+    background:#fff;
+    padding:25px 20px;
+    display:none;
+    box-shadow:0 10px 20px rgba(0,0,0,0.08);
+    z-index:99999;
+    border-top:1px solid #eee;
+    box-shadow:0 10px 20px rgba(0,0,0,0.08);
+
+}
+
+.mobile-menu.active{
+    display:block;
+    left:0;
+}
+
+.mobile-menu ul{
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.mobile-menu ul li{
+    margin-bottom:18px;
+    width:100%;
+}
+
+.mobile-menu ul li:last-child{
+    margin-bottom:0;
+}
+
+.mobile-menu ul li a{
+    text-decoration:none;
+    color:#000;
+    font-size:16px;
+    font-weight:600;
+    font-family:'Montserrat', sans-serif;
+    transition:all 0.3s ease;
+    display:block;
+    width:100%;
+    padding-bottom:10px;
+    border-bottom:1px solid #ececec;
+
+}
+
+.mobile-menu ul li a:hover{
+    color:#123a7a;
+    padding-left:5px;
+}
+
+/* =========================
+   PRODUCT SECTION
+========================= */
+
+.products-section{
+    width:100%;
+    padding:30px 0 80px;
+    background:#f3f3f5;
+}
+
+.container{
+    width:100%;
+    max-width:1320px;
+    margin:auto;
+    padding:0 20px;
+}
+
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb{
+    margin-bottom:28px;
+}
+
+.breadcrumb a{
+    text-decoration:none;
+    color:#6f78a8;
+    font-size:16px;
+    font-family:'Poppins', sans-serif;
+}
+
+.breadcrumb span{
+    margin:0 10px;
+    color:#6f78a8;
+}
+
+/* =========================
+   PRODUCTS WRAPPER
+========================= */
+
+.products-wrapper{
+    display:grid;
+    grid-template-columns:320px 1fr;
+    gap:35px;
+    align-items:start;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.categories-sidebar{
+    background:#fff;
+    border-radius:14px;
+    padding:35px;
+}
+
+/* SEARCH BOX */
+
+.search-box{
+    width:100%;
+    height:52px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    overflow:hidden;
+    display:flex;
+    margin-bottom:28px;
+    background:#fff;
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    padding:0 16px;
+    font-size:15px;
+    font-family:'Poppins', sans-serif;
+}
+
+.search-box button{
+    width:60px;
+    border:none;
+    background:#123a7a;
+    color:#fff;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.search-box button:hover{
+    background:#2a8c43;
+}
+
+/* SIDEBAR TITLE */
+
+.categories-sidebar h3{
+    font-size:20px;
+    color:#123a7a;
+    font-weight:700;
+    margin-bottom:24px;
+    font-family:'Montserrat', sans-serif;
+}
+
+/* CATEGORY LIST */
+
+.categories-sidebar ul{
+    list-style:none;
+}
+
+.categories-sidebar ul li{
+    margin-bottom:22px;
+    font-size:18px;
+    font-weight:500;
+    color:#000;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    font-family:'Poppins', sans-serif;
+}
+
+.categories-sidebar ul li:hover{
+    color:#2a8c43;
+}
+
+/* =========================
+   PRODUCTS GRID
+========================= */
+
+.products-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+}
+
+/* =========================
+   PRODUCT CARD
+========================= */
+
+.product-card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    border:1px solid #dcdcdc;
+    transition:all 0.3s ease;
+}
+
+.product-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.08);
+}
+
+/* PRODUCT IMAGE */
+
+.product-image{
+    width:100%;
+    height:420px;
+    overflow:hidden;
+    background:#fff;
+}
+
+.product-image img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    transition:all 0.4s ease;
+}
+
+.product-card:hover .product-image img{
+    transform:scale(1.08);
+}
+
+/* PRODUCT CONTENT */
+
+.product-content{
+    padding:20px 24px 26px;
+}
+
+/* PRODUCT CATEGORY */
+
+.product-category{
+    text-decoration:none;
+    color:#7c84b3;
+    font-size:15px;
+    font-family:'Poppins', sans-serif;
+    transition:all 0.3s ease;
+}
+
+.product-category:hover{
+    text-decoration:underline;
+}
+
+/* PRODUCT TITLE */
+
+.product-content h3{
+    margin:12px 0 16px;
+}
+
+.product-content h3 a{
+    text-decoration:none;
+    color:#123a7a;
+    font-size:18px;
+    font-weight:700;
+    font-family:'Montserrat', sans-serif;
+    transition:all 0.3s ease;
+}
+
+.product-content h3 a:hover{
+    color:#2a8c43;
+}
+
+/* BUTTON */
+
+.product-content button{
+    padding:10px 18px;
+    border:none;
+    background:#d9d9d9;
+    border-radius:4px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    font-family:'Poppins', sans-serif;
+}
+
+.product-content button:hover{
+    background:#123a7a;
+    color:#fff;
+    transform:scale(1.03);
+}
+
+.product-content button:active{
+    transform:scale(0.97);
+}
+
+/* =========================
+   FLOATING ICONS
+========================= */
+
+.floating-icons{
+    position:fixed;
+    right:28px;
+    top:50%;
+    transform:translateY(-50%);
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+    z-index:999;
+}
+
+.floating-icons a{
+    width:62px;
+    height:62px;
+    border-radius:50%;
+    background:#123a7a;
+    color:#fff;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    transition:all 0.3s ease;
+}
+
+.floating-icons a:hover{
+    transform:scale(1.08);
+}
+
+/* =========================
+   PRODUCT DETAIL SECTION
+========================= */
+
+.product-detail-section{
+    width:100%;
+    padding:30px 0 80px;
+    background:#f3f3f5;
+}
+
+.product-detail-section .container{
+    width:100%;
+    max-width:1320px;
+    margin:auto;
+    padding:0 20px;
+}
+
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb{
+    margin-bottom:28px;
+}
+
+.breadcrumb a{
+    text-decoration:none;
+    color:#6f78a8;
+    font-size:16px;
+    font-family:'Poppins', sans-serif;
+}
+
+.breadcrumb span{
+    margin:0 10px;
+    color:#6f78a8;
+}
+
+/* =========================
+   MAIN WRAPPER
+========================= */
+
+.product-detail-wrapper{
+    display:grid;
+    grid-template-columns:320px 1fr;
+    gap:35px;
+    align-items:start;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.categories-sidebar{
+    background:#fff;
+    border-radius:14px;
+    padding:35px;
+}
+
+/* SEARCH BOX */
+
+.search-box{
+    width:100%;
+    height:52px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    overflow:hidden;
+    display:flex;
+    margin-bottom:28px;
+    background:#fff;
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    padding:0 16px;
+    font-size:15px;
+    font-family:'Poppins', sans-serif;
+}
+
+.search-box button{
+    width:60px;
+    border:none;
+    background:#123a7a;
+    color:#fff;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.search-box button:hover{
+    background:#2a8c43;
+}
+
+/* SIDEBAR TITLE */
+
+.categories-sidebar h3{
+    font-size:20px;
+    color:#123a7a;
+    font-weight:700;
+    margin-bottom:24px;
+    font-family:'Montserrat', sans-serif;
+}
+
+/* CATEGORY LIST */
+
+.categories-sidebar ul{
+    list-style:none;
+}
+
+.categories-sidebar ul li{
+    margin-bottom:22px;
+    font-size:18px;
+    font-weight:500;
+    color:#000;
+    transition:all 0.3s ease;
+    font-family:'Poppins', sans-serif;
+}
+
+.categories-sidebar ul li:hover{
+    color:#2a8c43;
+}
+
+/* =========================
+   RIGHT DETAIL BOX
+========================= */
+
+.product-detail-box{
+    background:#fff;
+    border-radius:14px;
+    padding:45px;
+}
+
+.product-detail-box h2{
+    font-size:48px;
+    color:#123a7a;
+    font-weight:700;
+    margin-bottom:40px;
+    padding-bottom:25px;
+    border-bottom:1px solid #e5e5e5;
+    font-family:'Montserrat', sans-serif;
+}
+
+/* =========================
+   CONTENT WRAPPER
+========================= */
+
+.product-content-wrapper{
+    display:grid;
+    grid-template-columns:48% 48%;
+    gap:4%;
+    align-items:start;
+}
+
+/* =========================
+   IMAGE BOX
+========================= */
+
+.product-image-box{
+    border:1px solid #dcdcdc;
+    padding:30px;
+    transition:all 0.3s ease;
+    background:#fff;
+}
+
+.product-image-box:hover{
+    box-shadow:5px 5px 0 #123a7a;
+}
+
+.product-image-box img{
+    width:100%;
+    display:block;
+    object-fit:contain;
+}
+
+/* =========================
+   PRODUCT INFO
+========================= */
+
+.product-info{
+    padding-top:20px;
+}
+
+.info-group{
+    margin-bottom:35px;
+}
+
+.info-group h4{
+    font-size:20px;
+    color:#123a7a;
+    font-weight:700;
+    margin-bottom:18px;
+    font-family:'Montserrat', sans-serif;
+}
+
+.info-group select{
+    width:100%;
+    height:52px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    padding:0 18px;
+    font-size:16px;
+    outline:none;
+    font-family:'Poppins', sans-serif;
+    cursor:pointer;
+}
+
+.info-group p{
+    font-size:18px;
+    color:#000;
+    line-height:30px;
+    font-family:'Poppins', sans-serif;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.product-buttons{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-top:20px;
+}
+
+.enquire-btn{
+    width:210px;
+    height:54px;
+    border-radius:50px;
+    background:#d9d9d9;
+    color:#000;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+    font-weight:700;
+    transition:all 0.3s ease;
+    font-family:'Montserrat', sans-serif;
+}
+
+.enquire-btn:hover{
+    background:#123a7a;
+    color:#fff;
+    transform:scale(1.03);
+}
+
+.whatsapp-btn{
+    width:54px;
+    height:54px;
+    border-radius:50%;
+    background:#123a7a;
+    color:#fff;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:26px;
+    transition:all 0.3s ease;
+}
+
+.whatsapp-btn:hover{
+    background:#25D366;
+    transform:scale(1.08);
+}
+
+
+
+

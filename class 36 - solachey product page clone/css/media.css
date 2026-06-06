@@ -1,0 +1,134 @@
+/* =========================================
+   MOBILE MEDIA QUERY
+========================================= */
+
+@media only screen and (min-width: 200px) and (max-width:575px){
+
+    .header{
+        padding:14px 0;
+    }
+
+    .logo img{
+        width:120px;
+    }
+
+    .navbar{
+        display:none;
+    }
+
+    .header-btn{
+        display:none;
+    }
+
+    .hamburger{
+        display:block;
+    }
+    .mobile-menu{
+        display: block;
+    }
+    .products-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .products-grid{
+        grid-template-columns:1fr;
+    }
+
+    .categories-sidebar{
+        padding:24px;
+    }
+
+    .categories-sidebar ul li{
+        font-size:16px;
+    }
+
+    .product-image{
+        height:280px;
+    }
+
+    .floating-icons{
+        right:12px;
+    }
+
+    .floating-icons a{
+        width:50px;
+        height:50px;
+        font-size:22px;
+    }
+    .product-detail-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .categories-sidebar{
+        padding:24px;
+    }
+
+    .categories-sidebar ul li{
+        font-size:16px;
+    }
+
+    .product-detail-box{
+        padding:25px;
+    }
+
+    .product-detail-box h2{
+        font-size:32px;
+        margin-bottom:30px;
+    }
+
+    .product-content-wrapper{
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .product-image-box{
+        padding:20px;
+    }
+
+    .product-buttons{
+        flex-wrap:wrap;
+    }
+
+}
+
+/* =========================================
+   TABLET MEDIA QUERY
+========================================= */
+
+@media only screen and (min-width: 576px) and (max-width:991px){
+
+    .navbar{
+        display:none;
+    }
+
+    .header-btn{
+        display:none;
+    }
+
+    .hamburger{
+        display:block;
+    }
+
+    .logo img{
+        width:145px;
+    }
+    .products-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .products-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .product-image{
+        height:320px;
+    }
+    .product-detail-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .product-content-wrapper{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+}
